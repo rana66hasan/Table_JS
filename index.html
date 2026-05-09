@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet " href="index.css" />
+    <title>Table With JavaScript</title>
+</head>
+
+<body>
+    <div class="Father_Div">
+        <div class="Div_Nav">
+            <h1>Admine Dashboard _ Movie Store</h1>
+            <p>Create_Read_Update_Delete [CRUD]</p>
+        </div>
+        <div class="form_Movie_Data">
+            <input placeholder=" Enter title :" type="text" class="Title" />
+            <div class="Div1_inputs">
+                <input placeholder=" Enter price :" type="number" class="price" min="0" />
+                <input placeholder=" Enter count :" type="number" class="count" min="1" />
+            </div>
+            <div class="Div2_inputs">
+                <select class="genre">
+                    <option value="">Select Gener</option>
+                    <option value="Action">Action</option>
+                    <option value="Comedy">Comedy</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Animation">Animation</option>
+                    <option value="Sci_Fi">Sci_Fi</option>
+                    <option value="Drama">Drama</option>
+                </select>
+                <select class="rate">
+                    <option value="">Select Rating</option>
+                    <option value="1">⭐️</option>
+                    <option value="2">⭐️⭐️</option>
+                    <option value="3">⭐️⭐️⭐️</option>
+                    <option value="4">⭐️⭐️⭐️⭐️</option>
+                    <option value="5">⭐️⭐️⭐️⭐️⭐️</option>
+                </select>
+            </div>
+            <textarea class="description" placeholder="Enter Description"></textarea>
+            <button class="Button_Add" onclick="AddMovie()">Add Movie</button>
+        </div>
+        <div class="Div_Search">
+            <input placeholder="Search By Title or Genre" type="text" class="input_search" />
+            <div class="Div_Buttons">
+                <button class="searchTitle" onclick="Searchtitle()">Search By Title</button>
+                <button class="searchGenre" onclick="Searchgenre()">Search By Genre</button>
+                <button onclick="ShowAll()">Show All Movie</button>
+            </div>
+        </div>
+        <div class="Div_Table">
+            <table>
+                <thead>
+                    <tr>
+                        <td>Id</td>
+                        <td>Title</td>
+                        <td>Count</td>
+                        <td>Rate</td>
+                        <td>Genre</td>
+                        <td>Price</td>
+                        <td>Description</td>
+                        <td>Update</td>
+                        <td>Delete</td>
+                    </tr>
+                </thead>
+                <tbody class="tbody">
+
+                </tbody>
+            </table>
+        </div>
+        <div class="DivDelte">
+            <button onclick="DeleteAll()">Delete All Movie From Store</button>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>

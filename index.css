@@ -1,0 +1,154 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Div_Nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.Div_Nav p {
+    font-size: 27px;
+}
+
+.form_Movie_Data,
+.Div_Search,
+.DivDelte {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    gap: 20px;
+
+}
+
+.Father_Div {
+    padding: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    background-color: #4eadad;
+    color: white;
+}
+
+.Title,
+.description,
+.Div1_inputs,
+.Div2_inputs,
+.Button_Add,
+.input_search,
+.DivDelte button {
+    width: 100%;
+
+}
+
+.Title,
+.input_search,
+.DivDelte button {
+    height: 40px;
+    padding: 5px;
+}
+
+.description {
+    height: 70px;
+    padding: 5px;
+}
+
+.Div1_inputs input,
+.Div2_inputs select {
+    width: 49%;
+    height: 40px;
+    padding: 5px;
+}
+
+.Div1_inputs,
+.Div2_inputs {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Div_Table {
+    width: 80%;
+    overflow-x: auto;
+}
+
+.Div_Table table {
+    width: 100%;
+    text-align: center;
+    min-width: 600px;
+    border-collapse: collapse;
+}
+
+.Div_Table table thead td {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.Div_Buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.Div_Buttons button {
+    width: 33%;
+    height: 40px;
+    padding: 5px;
+    border: 4px #1e5353 solid;
+    border-radius: 10px;
+    font-weight: 600;
+    background-color: #bedbdb;
+    cursor: pointer;
+}
+
+.Button_Add,
+.DivDelte button {
+    border: 4px #1e5353 solid;
+    border-radius: 10px;
+    font-weight: 600;
+    background-color: #bedbdb;
+    height: 40px;
+    cursor: pointer;
+}
+
+.Div_Table table {
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.Div_Table thead {
+    color: black;
+}
+
+.Div_Table .tbody button {
+    border: 2px #1e5353 solid;
+    border-radius: 10px;
+    font-weight: 600;
+    background-color: #bedbdb;
+    height: 40px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 1400px) {
+
+    .Div_Table,
+    .form_Movie_Data,
+    .Div_Search,
+    .DivDelte {
+        width: 90%;
+    }
+
+    table thead tr td {
+        min-width: 90px;
+    }
+}
